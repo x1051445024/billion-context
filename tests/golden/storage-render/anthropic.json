@@ -57,9 +57,9 @@
   },
   {
    "i": 9,
-   "sha": "bc8d00d38b6ffcbe55dd6f96fa4b601756f139102a679eb16c7ee03fcf1b4c12",
-   "bytes": 49770,
-   "shaCiteNorm": "3a644f8e329771d1b4d5f4de0e14bece8a67e2908efa36776850574a56450587"
+   "sha": "9c271e9eab87e875e9be49b173b4dd8a2837cbbcafbefc12f68e62f361bc3595",
+   "bytes": 50062,
+   "shaCiteNorm": "7bb8282ad75aad0fc0223aa10818981c84f53de4e2c535d9f83070f877486859"
   },
   {
    "i": 10,
@@ -95,18 +95,18 @@
  "foldAt": 9,
  "editedAt": 12,
  "summaryFrom": 9,
- "stateDigest": "201eb6df8c4cf505ffaa628e67f738fe31daf482eae08baeb3b704b68932571a",
- "stateDigestAligned": "7b249e7388c7875c8540e7e950f6fda8aed08a57e1412149919e0a70e2eeec82",
+ "stateDigest": "d94b77520b409f87cc8c5515153bb0d064f5e2ef4a4874d735f64fb61923c181",
+ "stateDigestAligned": "a5aa65e709d38436a2bd7a79d21f2130053730ec3f1653015369b50c3d0c9855",
  "sectionDigests": {
-  "state": "37b26b4f6898afff",
+  "state": "00a2a829a848c768",
   "blockContents": "dc7d13d250c94bb4",
-  "stats": "7caf981f99159be9",
-  "metadata": "d5a483de67911378"
+  "stats": "dd0f6f503d566c01",
+  "metadata": "07c141ba74d166fe"
  },
  "stateKeyDigests": {
   "blocks": "3a454b9a16e4f0b9",
   "messageRefs": "3d09c9004582bdbc",
-  "nudge": "c3b7995ccbfe5543",
+  "nudge": "c2ca2cbbd6e493fc",
   "stats": "23312f7d5a0b9e27",
   "nextBlockId": "d4735e3a265e16ee",
   "nextRunId": "d4735e3a265e16ee",
